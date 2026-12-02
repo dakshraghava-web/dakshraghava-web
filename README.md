@@ -25,5 +25,5 @@
 
 ## Connect With Me
 
-- LinkedIn : [Daksh Raghav](https://www.linkedin.com/in/daksh-raghav-7669b9430)
+- LinkedIn : [Daksh Raghav](https://www.linkedin.com/in/daksh-raghav-645957453/)
 - Email : Contact via LinkedIn (kept private to prevent spam)
